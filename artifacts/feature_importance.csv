@@ -1,0 +1,65 @@
+feature,importance
+hot_technologies_mean_per_occupation,0.268232445740733
+expert_system_occupation_share,0.10864504687905358
+linked_occupations_count,0.10791146736714612
+ai_software_occupation_share,0.06544397890791125
+cip_family_title_Health Professions and Related Programs,0.04572052050862051
+occupation_typical_entry_education_Doctoral or professional degree,0.04263292211380919
+ai_tools_max_per_occupation,0.04160219898099988
+occupation_typical_entry_education_Bachelor's degree,0.03770732822530621
+cip_family_title_Psychology,0.028156994712381155
+cip_family_title_Social Sciences,0.02756625430607229
+occupation_typical_entry_education_High school diploma or equivalent,0.02667587026194135
+cip_family_title_Education,0.01894668589891933
+cip_family_title_Visual and Performing Arts,0.0162829732305334
+"cip_family_title_Business, Management, Marketing, and Related Support Services",0.015621903140685364
+cip_family_title_Computer and Information Sciences and Support Services,0.01437186360835771
+cip_family_title_Biological and Biomedical Sciences,0.01334326524280403
+cip_family_title_Public Administration and Social Service Professions,0.011861915489726578
+cip_family_title_Physical Sciences,0.011514750865687916
+occupation_typical_entry_education_Postsecondary nondegree award,0.010967898903184302
+occupation_typical_entry_education_Associate's degree,0.008250705952399835
+cip_family_title_Engineering,0.007060228236824351
+"cip_family_title_Communication, Journalism, and Related Programs",0.006879294962515773
+cip_family_title_Legal Professions and Studies,0.005140419650369103
+cip_family_title_Engineering/Engineering-Related Technologies/Technicians,0.005023546483407375
+cip_family_title_Multi/Interdisciplinary Studies,0.004805853449904881
+cip_family_title_Agricultural/Animal/Plant/Veterinary Science and Related Fields,0.004684186787332291
+credential_name_First Professional Degree,0.004087642695320892
+cip_family_title_Philosophy and Religious Studies,0.003681249214591449
+cip_family_title_English Language and Literature/Letters,0.003423216524291497
+credential_name_Undergraduate Certificate or Diploma,0.003240071845621822
+cip_family_title_Natural Resources and Conservation,0.002401765697758227
+"cip_family_title_Foreign Languages, Literatures, and Linguistics",0.002148454205105326
+"cip_family_title_Homeland Security, Law Enforcement, Firefighting and Related Protective Services",0.0020469906673277576
+credential_name_Bachelor's Degree,0.001986437714746363
+cip_family_title_Mathematics and Statistics,0.001965187593001042
+credential_name_Associate's Degree,0.001871245488672329
+cip_family_title_History,0.0017916498543196025
+"cip_family_title_Parks, Recreation, Leisure, Fitness, and Kinesiology",0.0017280052496475276
+occupation_typical_entry_education_Master's degree,0.0016359217899452954
+"cip_family_title_Area, Ethnic, Cultural, Gender, and Group Studies",0.0014165545923625824
+cip_family_title_Architecture and Related Services,0.0013739578031770757
+credential_name_Doctoral Degree,0.0011831758586239233
+credential_name_Master's Degree,0.0011237927185629366
+cip_family_title_Family and Consumer Sciences/Human Sciences,0.0011163650227778296
+cip_family_title_Theology and Religious Vocations,0.001095451486238106
+"institution_control_Private, nonprofit",0.0008130616816452229
+cip_family_title_Library Science,0.0007627040296922353
+"institution_control_Private, for-profit",0.0007199360918011047
+institution_control_Public,0.0007137220990435305
+credential_name_Graduate/Professional Certificate,0.0005670285564918864
+cip_family_title_Communications Technologies/Technicians and Support Services,0.00044235379180186023
+"cip_family_title_Culinary, Entertainment, and Personal Services",0.0004136703857670229
+institution_control_Foreign,0.00041169505118560047
+cip_family_title_Mechanic and Repair Technologies/Technicians,0.00025124992777360696
+cip_family_title_Science Technologies/Technicians,0.00019596231868534864
+cip_family_title_Transportation and Materials Moving,8.31044190288078e-05
+cip_family_title_Construction Trades,7.288847611091364e-05
+occupation_typical_entry_education_No formal educational credential,4.4907247732058556e-05
+cip_family_title_Military Technologies and Applied Sciences,4.342086241904479e-05
+cip_family_title_Precision Production,3.978114460302414e-05
+credential_name_Post-baccalaureate Certificate,2.399481199610934e-05
+credential_name_Non-Credential Program (Preparatory Coursework/Teacher Certification),1.6459455068696677e-05
+cip_family_title_Health Professions Residency/Fellowship Programs,8.238677530167683e-06
+cip_family_title_Medical Residency/Fellowship Programs,8.165042905448089e-06

@@ -1,0 +1,285 @@
+{
+  "built_at": "2026-12-09T16:33:51",
+  "data_file": "college_majors_2026.csv",
+  "cleaning_log": [
+    [
+      "rows received",
+      227980
+    ],
+    [
+      "after removing exact duplicates",
+      227980
+    ],
+    [
+      "after dropping rows missing required values",
+      218368
+    ],
+    [
+      "after range checks",
+      218368
+    ]
+  ],
+  "rows_clean": 218368,
+  "occupations": 132,
+  "split": {
+    "train_programs": 203994,
+    "test_programs": 14374,
+    "train_occupations": 105,
+    "test_occupations": 27,
+    "train_pct_strong": 35.018677019912346,
+    "test_pct_strong": 8.577988033950188
+  },
+  "rf_params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample"
+  },
+  "held_out": {
+    "Random forest": {
+      "accuracy": 0.8412411298177265,
+      "precision": 0.35078236130867707,
+      "recall": 1.0,
+      "f1": 0.5193765796124684,
+      "roc_auc": 0.9842848046575501
+    },
+    "Logistic regression": {
+      "accuracy": 0.9222206762209545,
+      "precision": 0.5377544320420223,
+      "recall": 0.6642335766423357,
+      "f1": 0.5943396226415094,
+      "roc_auc": 0.953310383054145
+    }
+  },
+  "rf_confusion_matrix": [
+    [
+      10859,
+      2282
+    ],
+    [
+      0,
+      1233
+    ]
+  ],
+  "rf_train_seconds": 47.6,
+  "cv_tuning": [
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "fold_auc": [
+        0.6756077717461701,
+        0.9253761355403947,
+        0.8609795181284015,
+        0.9045790226458641,
+        0.9791116760203065
+      ],
+      "mean_auc": 0.8691308248162273,
+      "std_auc": 0.10395529155331744,
+      "seconds": 88.6
+    },
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 1,
+        "max_features": 0.5
+      },
+      "fold_auc": [
+        0.6003053634321647,
+        0.9412395957658611,
+        0.9022733173883499,
+        0.9263671130082615,
+        0.9394957729466904
+      ],
+      "mean_auc": 0.8619362325082655,
+      "std_auc": 0.13155503499990379,
+      "seconds": 106.2
+    },
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "fold_auc": [
+        0.7519886619363819,
+        0.9716115715670588,
+        0.8702903492436656,
+        0.9222689078457086,
+        0.9735372353548598
+      ],
+      "mean_auc": 0.897939345189535,
+      "std_auc": 0.08221999084746631,
+      "seconds": 82.1
+    },
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "fold_auc": [
+        0.6347772672455705,
+        0.9667171351286554,
+        0.897146122497092,
+        0.9262386132434363,
+        0.9524963373324122
+      ],
+      "mean_auc": 0.8754750950894333,
+      "std_auc": 0.12266979592401689,
+      "seconds": 109.4
+    },
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": "sqrt"
+      },
+      "fold_auc": [
+        0.7032510973415479,
+        0.9937345272034566,
+        0.8766366247091739,
+        0.9286683818710546,
+        0.972508168422402
+      ],
+      "mean_auc": 0.894959759909527,
+      "std_auc": 0.10391768867576737,
+      "seconds": 72.7
+    },
+    {
+      "model": "Random forest",
+      "params": {
+        "min_samples_leaf": 20,
+        "max_features": 0.5
+      },
+      "fold_auc": [
+        0.5973330617213519,
+        0.9529542780490856,
+        0.8889580841423358,
+        0.913231747820503,
+        0.9343039784338862
+      ],
+      "mean_auc": 0.8573562300334325,
+      "std_auc": 0.13175184362918713,
+      "seconds": 108.9
+    },
+    {
+      "model": "Logistic regression",
+      "params": null,
+      "fold_auc": [
+        0.6884151561013174,
+        0.9977251731650241,
+        0.755645213148324,
+        0.8285235478179802,
+        0.9667266300712072
+      ],
+      "mean_auc": 0.8474071440607706,
+      "std_auc": 0.11906968045873158,
+      "seconds": 5.0
+    }
+  ],
+  "kmeans_silhouette": {
+    "2": 0.4423807047547588,
+    "3": 0.45177984039504715,
+    "4": 0.35727507282581716,
+    "5": 0.38647025705236393,
+    "6": 0.34639161902963,
+    "7": 0.34272402612273756,
+    "8": 0.3460349876594463
+  },
+  "zone_sizes": {
+    "A": 20,
+    "B": 10,
+    "C": 102
+  },
+  "tests": {
+    "chi_square_ai_vs_tier": {
+      "chi2": 42383.23353410221,
+      "dof": 4,
+      "p_value": 0.0,
+      "cramers_v": 0.31152115724967616,
+      "n_programs": 218368
+    },
+    "kruskal_wallis_wage_by_ai_group": {
+      "H": 44894.698768473034,
+      "p_value": 0.0
+    },
+    "spearman_occupation_ai_vs_career_score": {
+      "rho": 0.3645352721573292,
+      "p_value": 1.7298854850770374e-05,
+      "n_occupations": 132
+    },
+    "spearman_occupation_ai_vs_wage": {
+      "rho": 0.3728747801991408,
+      "p_value": 1.0670301391674285e-05,
+      "n_occupations": 132
+    }
+  },
+  "model_tests": {
+    "held_out_permutation_rf_auc": {
+      "auc": 0.9842848046575501,
+      "null_mean": 0.4944121682458838,
+      "null_95th": 0.8924700886390944,
+      "n_permutations": 5000,
+      "p_value": 0.0015996800639872025,
+      "n_occupations": 27
+    },
+    "held_out_bootstrap_ci": {
+      "rf_auc_95ci": [
+        0.9438659113336222,
+        1.0
+      ],
+      "lr_auc_95ci": [
+        0.844694219867595,
+        1.0
+      ],
+      "rf_minus_lr_95ci": [
+        -0.011451758739301602,
+        0.09975511275335133
+      ],
+      "share_rf_better": 0.667,
+      "n_boot": 2000
+    },
+    "cv_rf_vs_chance": {
+      "t": 9.679868389374745,
+      "df": 4,
+      "p_value": 0.000637365724648558,
+      "mean_auc": 0.897939345189535
+    },
+    "cv_rf_vs_logistic_paired": {
+      "t": 1.9144502827935623,
+      "df": 4,
+      "p_value": 0.12808748744156984,
+      "mean_difference": 0.05053220112876435
+    }
+  },
+  "ai_outcomes": [
+    {
+      "ai_exposure_category": "No AI Exposure",
+      "programs": 143938,
+      "median_wage": 74477.0,
+      "median_growth": 3.51,
+      "median_openings": 111.9,
+      "pct_strong": 22.442301546499188
+    },
+    {
+      "ai_exposure_category": "Low AI Exposure",
+      "programs": 43593,
+      "median_wage": 85378.0,
+      "median_growth": 3.83,
+      "median_openings": 444.6,
+      "pct_strong": 39.153075034982685
+    },
+    {
+      "ai_exposure_category": "High AI Exposure",
+      "programs": 30837,
+      "median_wage": 123708.0,
+      "median_growth": 7.14,
+      "median_openings": 204.3,
+      "pct_strong": 75.55209650744236
+    }
+  ],
+  "runtime_seconds": 142.1
+}

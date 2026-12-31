@@ -1,0 +1,16 @@
+{
+  "mean": {
+    "occupation_median_wage_2024_usd": 88158.56204663687,
+    "occupation_growth_pct_2024_34": 4.54864884048945,
+    "occupation_annual_openings_thousands": 240.8668435851407
+  },
+  "std": {
+    "occupation_median_wage_2024_usd": 27603.182639327984,
+    "occupation_growth_pct_2024_34": 4.518279333007627,
+    "occupation_annual_openings_thousands": 337.12887042297666
+  },
+  "cuts": [
+    -0.418800000108919,
+    0.31348566610459977
+  ]
+}
